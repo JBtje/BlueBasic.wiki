@@ -39,7 +39,7 @@ Obviously there's much to explain here, but essentially this creates and adverti
 
 # Try it yourself
 
-At some point I will build some hardware specifically loaded with Blue Basic and make it available (including all the Eagle files and so forth). In the meantime you're welcome to try this yourself on your favorite TI BLE hacking board. Some cheap ones can be found at [FastTech](http://www.fasttech.com/product/1292002-ti-cc2540-bluetooth-4-0-ble-2540-transparent) although they are tricky to solder. These are made by [Huamao Technology Co. Ltd](http://www.jnhuamao.cn/bluetooth.asp?ID=1). Alternatively, you can buy a [Texas Instrument Development Kit](http://www.ti.com/tool/cc2540dk-mini). You will also need the CC Debugger tool to flash the chips. The software for this is free from TI, but the hardware is about [$60](http://www.amazon.com/gp/offer-listing/B00GRLWU9U) (it comes with the TI dev kit).
+At some point I will build some hardware specifically loaded with Blue Basic and make it available (including all the Eagle files and so forth). In the meantime you're welcome to try this yourself on your favorite TI BLE hacking board. Some cheap ones can be found at [FastTech](http://www.fasttech.com/product/1292002-ti-cc2540-bluetooth-4-0-ble-2540-transparent) for $7 (including shipping) although they are tricky to solder. These are made by [Huamao Technology Co. Ltd](http://www.jnhuamao.cn/bluetooth.asp?ID=1). Alternatively, you can buy a [Texas Instrument Development Kit](http://www.ti.com/tool/cc2540dk-mini). You will also need the CC Debugger tool to flash the chips. The software for this is free from TI, but the hardware is about [$60](http://www.amazon.com/gp/offer-listing/B00GRLWU9U) (it comes with the TI dev kit).
 
 # Hex
 
