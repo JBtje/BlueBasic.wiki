@@ -40,3 +40,13 @@ Obviously there's much to explain here, but essentially this creates and adverti
 # Try it yourself
 
 At some point I will build some hardware specifically loaded with Blue Basic and make it available (including all the Eagle files and so forth). In the meantime you're welcome to try this yourself on your favorite TI BLE hacking board. Some cheap ones can be found at [FastTech](http://www.fasttech.com/products/1005/10008268/1740900) although they are tricky to solder. These are made by [Huamao Technology Co. Ltd](http://www.jnhuamao.cn/bluetooth.asp?ID=1). Alternatively, you can buy a [Texas Instrument Development Kit](http://www.ti.com/tool/cc2540dk-mini). You will also need the CC Debugger tool to flash the chips. The software for this is free from TI, but the hardware is about [$60](http://www.amazon.com/gp/offer-listing/B00GRLWU9U) (it comes with the TI dev kit).
+
+# Hex
+
+To avoid having to buy a very expansive compiler (rather the point of this), you can find the HEX upload files here:
+
+[https://github.com/aanon4/BlueBasic/tree/master/hex](https://github.com/aanon4/BlueBasic/tree/master/hex)
+
+You also need the console app which you can find here:
+
+[https://github.com/aanon4/BlueBasic-Console](https://github.com/aanon4/BlueBasic-Console)
