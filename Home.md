@@ -6,4 +6,7 @@ Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 a
 
 ## Examples
 
+Simple Bluetooth controlled LED
 [iBeacon](https://github.com/aanon4/BlueBasic/wiki/Example:-iBeacon)
+SPI communication with MB85RS64V FRAM chip
+Bluetooth advert scanning
