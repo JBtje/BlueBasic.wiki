@@ -6,8 +6,14 @@ Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 a
 * Basic BASIC
 * Using SPI
 * Bluetooth Low Energy
-* * Services
-* * Characteristics
+ * Peripheral and Central
+ * Services
+ * Characteristics
+ * Values
+ * Connections
+ * Adverts
+ * Scans
+ * Observing
 
 ## Examples
 
