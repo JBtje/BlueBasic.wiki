@@ -1,20 +1,22 @@
-Pins
-====
+## Syntax
 
-Syntax
+`PINMODE <pin> INPUT [PULLUP|PULLDOWN]`
 
-PINMODE <pin> INPUT [PULLUP|PULLDOWN]
-PINMODE <pin> OUTPUT
-PINMODE <pin> ADC
+`PINMODE <pin> OUTPUT`
 
-<pin> = expression
-<variable> = <pin>
+`PINMODE <pin> ADC`
 
-ANALOGREFERENCE INTERNAL|EXTERNAL
-ANALOGRESOLUTION 8|10|12|14
 
-Description
------------
+`<pin> = expression`
+
+`<variable> = <pin>`
+
+
+`ANALOGREFERENCE INTERNAL|EXTERNAL`
+
+`ANALOGRESOLUTION 8|10|12|14`
+
+## Description
 
 The CC254X has many input and output pins which can be used in a program. These are managed in three groups, P0, P1 and P2.
 P0 and P1 have 8 pins each (0 to 7) while P3 has 5 pins (0 to 5). How each pin is used can be set indpendently of other pins, but there are a few occasions when pins in the same group must have the same properties. For example, if one pin in group P0 is
