@@ -1,7 +1,7 @@
 The following table describes how the pin names in BASIC are mapped to those of the CC245X device:
 
-| BASIC | SPI0 | SPI1 | SPI2 | SPI3 | CC245X | ADC  | Notes |
-|-------|------|------|------|------|--------|------|-------|
+| BASIC | SPI0 | SPI1 | SPI2 | SPI3 | CC245X | ADC  |
+|-------|------|------|------|------|--------|------|
 | P0(0) |      |      |      |      | P0_0   | ADC0 |
 | P0(1) |      |      |      |      | P0_1   | ADC1 |
 | P0(2) | MI   |      |      |      | P0_2   | ADC2 |
@@ -19,8 +19,8 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P1(6) |      |      |      | MO   | P1_6   |      |
 | P1(7) |      |      |      | MI   | P1_7   |      |
 | P2(0) |      |      |      |      | P2_0   |      |
-| P2(1) |      |      |      |      | P2_1   |      | Used for CC Debugger
-| P2(2) |      |      |      |      | P2_2   |      | Used for CC Debugger
+| P2(1) |      |      |      |      | P2_1   |      |
+| P2(2) |      |      |      |      | P2_2   |      |
 | P2(3) |      |      |      |      | P2_3   |      |
 | P1(4) |      |      |      |      | P2_4   |      |
 
