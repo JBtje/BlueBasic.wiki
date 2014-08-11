@@ -24,7 +24,7 @@ Pins are addressed by group, and pin within that group:
 
 | BASIC | CC254X |
 --------|---------
-| P0(0) | Pin P0_0 (the naming convention in the datasheet) |
+| P0(0) | Pin P0_0 ([naming convention](Pin-names-and-uses)) |
 | P1(7) | Pin P1_7 |
 | P2(0) | Pin P2_0 |
 
