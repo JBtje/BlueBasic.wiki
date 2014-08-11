@@ -19,9 +19,9 @@ This configures the SPI interface to use port 0, SPI mode 0, most significant bi
 | port | USART                 |
 -------|------------------------
 | 0    | USART 0               |
-| 1    | USART 0, altenative 1 |
+| 1    | USART 0, alternate    |
 | 2    | USART 1               |
-| 3    | USART 1, altenative 1 |
+| 3    | USART 1, alternate    |
 
 See pinout reference for more information.
 
