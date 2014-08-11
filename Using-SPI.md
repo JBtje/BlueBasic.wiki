@@ -1,5 +1,3 @@
-# Using SPI
-
 ## Syntax
 
 `SPI <port> <mode> LSB|MSB <speed in MHz>`
