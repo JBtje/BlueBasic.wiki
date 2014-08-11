@@ -16,34 +16,40 @@ SPI is configured as follows:
 
 This configures the SPI interface to use port 0, SPI mode 0, most significant bit first, and running at 1Mhz. Other options are:
 
-port
+### Port
 
-0	USART 0
-1	USART 0, altenative 1
-2	USART 1
-3	USART 1, altenative 1
+| port | USART                 |
+-------|------------------------
+| 0    | USART 0               |
+| 1    | USART 0, altenative 1 |
+| 2    | USART 1               |
+| 3    | USART 1, altenative 1 |
 
 See pinout reference for more information.
 
-mode
+### SPI mode
 
-	CPOL	CPHA
-0	0	0
-1	0	1
-2	1	0
-3	1	1
+| mode | CPOL | CPHA |
+-------|------|-------
+| 0    | 0    | 0    |
+| 1    | 0    | 1    |
+| 2    | 1    | 0    |
+| 3    | 1    | 1    |
 
-Endian
+### SPI endian
 
-LSB	bit 0 read/written first
-MSB	bit 7 read/written first
+| Endian |                          |
+-------------------------------------
+| LSB    | bit 0 read/written first |
+| MSB    | bit 7 read/written first |
 
 speed
 
-	Bus speed
-1	1MHz
-2	2MHz
-4	4Mhz
+| Speed | Bus speed |
+--------|------------
+| 1     | 1MHz      |
+| 2     | 2MHz      |
+| 4     | 4Mhz      |
 
 One the SPI interface is initiated, data can be transfered to and from  device as follows:
 
