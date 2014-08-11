@@ -39,7 +39,7 @@ See pinout reference for more information.
 ### SPI endian
 
 | Endian |                          |
--------------------------------------
+---------|---------------------------
 | LSB    | bit 0 read/written first |
 | MSB    | bit 7 read/written first |
 
@@ -62,6 +62,7 @@ Once the transfer is completed, pin P0(0) is set to 1.
 Specifying the pin to use to select the device allows the SPI interface to be used with many different devices, each selected
 by different pins. Also note that the pin must have been previous set as an output and value set to 1.
 
-`PINMODE P0(0) OUTPUT`
-
-`P0(0) = 1`
+```
+PINMODE P0(0) OUTPUT
+P0(0) = 1
+```
