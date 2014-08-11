@@ -49,7 +49,7 @@ speed
 | 2     | 2MHz      |
 | 4     | 4Mhz      |
 
-One the SPI interface is initiated, data can be transfered to and from  device as follows:
+Once the SPI interface is initiated, data can be transfered to and from  device as follows:
 
 `SPI TRANSFER P0(0) D`
 
