@@ -45,9 +45,9 @@ speed
 
 | Speed | Bus speed |
 --------|------------
-| 1     | 1MHz      |
-| 2     | 2MHz      |
-| 4     | 4Mhz      |
+| 1     | 1 MHz     |
+| 2     | 2 MHz     |
+| 4     | 4 Mhz     |
 
 Once the SPI interface is initiated, data can be transfered to and from  device as follows:
 
