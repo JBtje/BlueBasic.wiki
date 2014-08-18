@@ -11,10 +11,12 @@ Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 a
  * Subroutines
 * [I/O Pins](IO-Pins)
  * [Pin names and uses](Pin-names-and-uses)
+ * Using the WIRE command
 * Time, delays and timers
 * Interrupts
 * [Monitoring power](Monitoring-Power)
 * [Using SPI](Using-SPI)
+* Using I2C
 * Bluetooth Low Energy
  * Peripheral and Central
  * Services
