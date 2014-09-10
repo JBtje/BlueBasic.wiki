@@ -8,7 +8,7 @@
 
 SPI (Serial Peripheral Interface - wikipedia entry) is a defacto standard for connecting the CC254X to peripheral devices. BlueBasic supports the use of a single SPI interface in Master mode (no Slave support at this time), chosen from the 4 available on the device. SPI is configured as follows:
 
-`SPI MASTER 0 0 MSB 1`
+`SPI MASTER 0, 0, MSB 1`
 
 This configures the SPI interface to use port 0, SPI mode 0, most significant bit first, and running at 1Mhz. Other options are:
 
