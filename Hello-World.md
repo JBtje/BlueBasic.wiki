@@ -53,4 +53,18 @@ When you make a connection to a BlueBasic device, it sends over a few lines of i
 
 ### Finally ... Hello World
 
-...
+Finally, we are ready to write our first program. As is tradition, this will be "Hello World". Select the right "console" window by clicking into it and then type the following three lines:
+
+```
+NEW
+10 print "Hello World"
+RUN
+```
+
+Hit the enter-key after `RUN` and the program will execute from the first (and only) line, and it will print **Hello World** onto the screen. Success!
+
+![BlueBasic Console, Hello World](images/console04.png)
+
+Let us look at each of these three lines. The first line is just `NEW`. This erases any program and data which may already be on the device and prepared it for an entirely new program. The second line `10 print "Hello World"` is our actual program. In BASIC, all program lines are numbered (if they are not, they will be executed immediately) and are executed in numeric order (unless the program tells it to do otherwise ... but that is for another day). This line creates a program line 10 which will print the message to the console. The third line is `RUN`. This executes the program from the first line.
+
+Feel free to tinker with this, very trivial, example. Add more `PRINT` lines or change the message. There's lots more to do, but this is the beginning.
