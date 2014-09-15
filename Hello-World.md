@@ -31,4 +31,26 @@ Congratulations. BlueBasic is now installed on your device. We can put away the 
 
 ## Writing "Hello World"
 
+One the initial BlueBasic is installed on the device, all remaining interactions with the device will be from the Blue Basic Console. This is open source, but you can find a precompiled version [here](../blob/master/Console/Blue%20Basic.zip). Currently only an OSX version is available; Windows, iOS and Android versions will be made available in the future. The console program interacts with your BlueBasic device using the bluetooth radio. There's no need to attach any cables to the device when you need to load a new program, reconfigure, or even upgrade the firmware; it all happens wirelessly.
+
+### Using the Console
+
+Download and unzip the Console program. This will produce a single "Blue Basic" app which you can install wherever you prefer on your machine. Launch the app in the usual way and you should see a screen something like this:
+
+![BlueBasic console](images/console01.png)
+
+The Console is split into three sections: the left column which lists any Bluetooth device in range, the bottom status bar which show the state of the current BlueBasic connection, and the right text window. The right window, when connected to a device, is where you type to interact with the platform. In the picture above we see two devices, both named "(null)"; two bluetooth devices which are in range but not publishing any identifiable name. These are not BlueBasic devices. In the following an addition device has appeared:
+
+![BlueBasic console & device](images/console02.png)
+
+The device named **BASIC#A5** is a BlueBasic device. The hexadecimal value after the **#** is part of the device's unique address and helps to distinguish different devices when browsing.
+
+To connect to this device, double click the name. The status bar will change from "Not connected" to "Connecting..." and the to "Connected". Once connected your console should look something like this:
+
+![BlueBasic connected console](images/console03.png)
+
+When you make a connection to a BlueBasic device, it sends over a few lines of introduction. In the image, these lines display the ... version? build? OAD? memory available?. The final line is **OK**, the traditional BASIC prompt indicating it is ready to accept new commands.
+
+### Finally ... Hello World
+
 ...
