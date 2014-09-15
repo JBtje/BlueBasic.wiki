@@ -43,13 +43,13 @@ The Console is split into three sections: the left column which lists any Blueto
 
 ![BlueBasic console & device](images/console02.png)
 
-The device named **BASIC#A5** is a BlueBasic device. The hexadecimal value after the **#** is part of the device's unique address and helps to distinguish different devices when browsing.
+The device named **BASIC#A4** is a BlueBasic device. The hexadecimal value after the **#** is part of the device's unique address and helps to distinguish different devices when browsing.
 
 To connect to this device, double click the name. The status bar will change from "Not connected" to "Connecting..." and the to "Connected". Once connected your console should look something like this:
 
 ![BlueBasic connected console](images/console03.png)
 
-When you make a connection to a BlueBasic device, it sends over a few lines of introduction. In the image, these lines display the ... version? build? OAD? memory available?. The final line is **OK**, the traditional BASIC prompt indicating it is ready to accept new commands.
+When you make a connection to a BlueBasic device, it sends over a few lines of introduction. In the image, these lines display the BlueBasic build and major release version, the memory available on the device for your program, and an **OK**. The final line is **OK**, the traditional BASIC prompt indicating it is ready to accept new commands.
 
 ### Finally ... Hello World
 
