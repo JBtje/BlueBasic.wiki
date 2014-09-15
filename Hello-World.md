@@ -15,13 +15,19 @@ This is very similar to the previous screen, but now you will see the CC debugge
 
 Now we need to select a file to flash to the device. One might already be selected in the "Flash image:" box, but we're going to navigate to a new one anyway. Current images for the CC2540 and CC2541 can be found [here](../tree/master/hex). There are two images types here - .HEX files and .BIN files. For the moment we are concerned with the .HEX files. The image matching your select chip should be downloaded onto your local machine. For this example we will assume the CC2541 chip is in use. So, we download the [BlueBasic-CC2541.hex](../blob/master/hex/BlueBasic-CC2541.hex) file.
 
+Once downloaded, hit the "..." to the right of the "Flash image:" box to open the standard Windows file selector dialog, navigate to the HEX file and select it. 
+
 ![SmartRF Programmer & file selector](images/smartrf03.png)
+
+Now, on the lower left, select the option "Erase, program and verify" and hit the big "Perform actions" button. This started the process of flashing the chip.
 
 ![SmartRF Programmer & programming](images/smartrf04.png)
 
+This process can take a minute or so, especially the verification step which reads back what was flashed onto the chip to check for errors. Once the process is completed, you should see something like this:
+
 ![SmartRF Programmer & verified](images/smartrf05.png)
 
-...
+Congratulations. BlueBasic is now installed on your device. We can put away the CC Debugger; we won't need it again.
 
 ## Writing "Hello World"
 
