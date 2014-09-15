@@ -39,7 +39,7 @@ Download and unzip the Console program. This will produce a single "Blue Basic" 
 
 ![BlueBasic console](images/console01.png)
 
-The Console is split into three sections: the left column which lists any Bluetooth device in range, the bottom status bar which show the state of the current BlueBasic connection, and the right text window. The right window, when connected to a device, is where you type to interact with the platform. In the picture above we see two devices, both named "(null)"; two bluetooth devices which are in range but not publishing any identifiable name. These are not BlueBasic devices. In the following an addition device has appeared:
+The Console is split into three sections: the left column which lists any Bluetooth device in range, the bottom status bar which show the state of the current BlueBasic connection, and the right text window. The right window, when connected to a device, is where you type to interact with the platform. In the picture above we see one device named "(null)"; a bluetooth device which is in range but not publishing any identifiable name. These are no BlueBasic devices. In the following an addition device has appeared:
 
 ![BlueBasic console & device](images/console02.png)
 
