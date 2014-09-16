@@ -12,9 +12,9 @@
 `<variable> = <pin>`
 
 
-`ANALOGREFERENCE INTERNAL|EXTERNAL`
+`ANALOG REFERENCE, INTERNAL|EXTERNAL`
 
-`ANALOGRESOLUTION 8|10|12|14`
+`ANALOG RESOLUTION, 8|10|12|14`
 
 ## Description
 
@@ -66,12 +66,12 @@ Values are read from the pin just as if they were digital inputs, but now the pi
 
 All analog pins share two additional properties; the analog resolution and the analog reference. By default, analog pins use the internal reference and have a resolution of 14 bits. These can be changed. For example:
 
-`ANALOGREFERENCE EXTERNAL`
+`ANALOG REFERENCE, EXTERNAL`
 
 This sets the analog pins to use an external reference. The external reference must be connected to pin P0(7).
 
 The resolution of the conversion can be changed as follows:
 
-`ANALOGRESOLUTION 10`
+`ANALOG RESOLUTION, 10`
 
 The following resolutions are available: 8 bit, 10 bit, 12 bit and 14 bit. Note that the CC254X returns a signed value for all ADC conversions. For the default, 14 bit, resolution the pin will return a value between 0 and 8191.
