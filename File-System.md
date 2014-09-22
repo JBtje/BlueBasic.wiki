@@ -1,6 +1,6 @@
 ## Syntax
 
-`OPEN <0-3>, READ|TRUNCATE|APPEND "<A-Z>" [ONREAD GOSUB <line number>] [ONWRITE GOSUB <line number>]`
+`OPEN <0-3>, READ|TRUNCATE|APPEND "<A-Z>"`
 
 `READ #<0-3>, <variable> [, ...]`
 
