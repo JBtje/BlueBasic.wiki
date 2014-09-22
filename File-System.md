@@ -1,14 +1,14 @@
 ## Syntax
 
-`OPEN <0-7>, READ|TRUNCATE|APPEND "<A-Z>" [ONREAD GOSUB <line number>] [ONWRITE GOSUB <line number>]`
+`OPEN <0-3>, READ|TRUNCATE|APPEND "<A-Z>" [ONREAD GOSUB <line number>] [ONWRITE GOSUB <line number>]`
 
-`READ #<0-7>, <variable> [, ...]`
+`READ #<0-3>, <variable> [, ...]`
 
-`WRITE #<0-7>, <variable>|<number> [, ...]`
+`WRITE #<0-3>, <variable>|<number> [, ...]`
 
-`<variable> = EOF(<0-7>)`
+`<variable> = EOF(<0-3>)`
 
-`CLOSE <0-7>`
+`CLOSE <0-3>`
 
 ## Description
 
