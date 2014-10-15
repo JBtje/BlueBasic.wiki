@@ -1,6 +1,6 @@
 ## Syntax
 
-`I2C MASTER <scl pin> <sda pin>`
+`I2C MASTER <scl pin> <sda pin> [PULLUP]`
 
 `I2C WRITE <address>, <variable>[, ...]`
 
