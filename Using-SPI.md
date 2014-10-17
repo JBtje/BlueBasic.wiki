@@ -1,6 +1,6 @@
 ## Syntax
 
-`SPI MASTER <port>, <mode>, LSB|MSB <speed in MHz>`
+`SPI MASTER <port>, <mode>, LSB|MSB <speed in MHz> [, <wordsize>]`
 
 `SPI TRANSFER <pin> <array variable>`
 
@@ -39,13 +39,22 @@ See pinout reference for more information.
 | LSB    | bit 0 read/written first |
 | MSB    | bit 7 read/written first |
 
-speed
+### Speed
 
 | Speed | Bus speed |
 --------|------------
 | 1     | 1 MHz     |
 | 2     | 2 MHz     |
 | 4     | 4 Mhz     |
+
+### Wordsize
+
+| Size |                                                  |
+-------|---------------------------------------------------
+| None | Chip select not toggled                          |
+| 8    | Chip select toggled after each byte transferred  |
+| 16   | Chip select toggled every two bytes transferred  |
+| 32   | Chip select toggled every four bytes transferred |
 
 Once the SPI interface is initiated, data can be transfered to and from  device as follows:
 
