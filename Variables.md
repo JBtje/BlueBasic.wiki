@@ -6,6 +6,7 @@
 ```
 DIM <variable>(<expression>)
 <variable>(<expression>) = <expression>
+<variable> = <expression>,<expression>,...
 ```
 
 ## Description
@@ -41,6 +42,18 @@ PRINT A(0)
 PRINT A(9)
 PRINT A(1) + A(2)
 PRINT A(B + 1)
+```
+
+Arrays can be assigned to in two ways; either as a whole or as individual elements. For example:
+
+```
+A = 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+```
+
+This assigns the 10 values to the ten elements in the array. Alternatively we can just assign a single element:
+
+```
+A(2) = 3
 ```
 
 Unlike integer variables, arrays are not global. Arrays only exist after the "DIM" definition is executed. If this happens in a subroutine (see GOSUB), the array will only exist for the duration of the subroutine.
