@@ -6,7 +6,7 @@ Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 a
 * Hardware
  * Blue Basic Petra
  * [Getting started with your own hardware](./Getting-started:-Hello-World)
-* [Consoles](Consoles)
+ * [Consoles](Consoles)
 * Basic BASIC
  * [Variables](Variables)
  * [Loops](Loops)
