@@ -1,10 +1,8 @@
 ## Syntax
 
-`PINMODE <pin> INPUT [PULLUP|PULLDOWN]`
+`PINMODE <pin> INPUT [PULLUP|PULLDOWN|ADC]`
 
 `PINMODE <pin> OUTPUT`
-
-`PINMODE <pin> ADC`
 
 
 `<pin> = expression`
@@ -60,7 +58,7 @@ This sets the pin high, while setting the value to 0 will make the pin low.
 
 The pins on group P0 can also read anlog signals. To enable a pin for analog input do the following:
 
-`PINMODE P0(0) ADC`
+`PINMODE P0(0) INPUT ADC`
 
 Values are read from the pin just as if they were digital inputs, but now the pin returns an integer value rather than a simple 0 or 1.
 
