@@ -57,4 +57,4 @@ This assigns the 10 values to the ten elements in the array. Alternatively we ca
 A(2) = 3
 ```
 
-Unlike integer variables, arrays are not global. Arrays only exist after the "DIM" definition is executed. If this happens in a [Subroutines]subroutine (see GOSUB), the array will only exist for the duration of the subroutine.
+Unlike integer variables, arrays are not global. Arrays only exist after the "DIM" definition is executed. If this happens in a [Subroutines](subroutine) (see GOSUB), the array will only exist for the duration of the subroutine.
