@@ -13,7 +13,7 @@
 - [IF](Conditionals)
 - [ELIF](Conditionals)
 - [ELSE](Conditionals)
-- [END](Conditionals)
+- END
 - GOTO
 - [GOSUB](Subroutines)
 - REM
