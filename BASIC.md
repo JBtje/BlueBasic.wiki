@@ -7,42 +7,42 @@
 - NEW
 - RUN
 - [FOR](Loops)
-- (TO)[Loops]
-- (STEP)[Loops]
-- (NEXT)[Loops]
-- (IF)[Conditionals]
--(ELIF)[Conditionals]
--(ELSE)[Conditionals]
--(END)[Conditionals]
--GOTO
--(GOSUB)[Subroutines]
--REM
--//
--PRINT
--REBOOT
--(DIM)[Variables]
--AUTORUN
--CONFIG
--+
---
--*
--/
--%
--&
--|
--^
-->
-->=
--<
--<=
--=
--==
--!=
--<<
-->>
--ABS
--LEN
--RND
+- [TO](Loops)
+- [STEP](Loops)
+- [NEXT](Loops)
+- [IF](Conditionals)
+- [ELIF](Conditionals)
+- [ELSE](Conditionals)
+- [END](Conditionals)
+- GOTO
+- [GOSUB](Subroutines)
+- REM
+- //
+- PRINT
+- REBOOT
+- [DIM](Variables)
+- AUTORUN
+- CONFIG
+- +
+- -
+- *
+- /
+- %
+- &
+- |
+- ^
+- >
+- >=
+- <
+- <=
+- =
+- ==
+- !=
+- <<
+- >>
+- ABS
+- LEN
+- RND
 
 ## Timers, interrupts and I/O
 ```
