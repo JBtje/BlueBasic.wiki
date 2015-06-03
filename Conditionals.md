@@ -23,7 +23,30 @@ END
 ```
 
 ## Description
-...
+This code is rather self explaining. Besides mathematical operations, the following logical operators can be used.
+```
+&  and
+|  or
+^  xor
+>  larger than
+>= larger than or equal
+<  smaller than
+<= smaller than or equal
+== is equal
+!= Is not equal
+```
 
 ## Example
-...
+```
+10 // Untested code
+20 IF A = 0
+30 PRINT "A = 0"
+50 END
+41 DIM A = 2
+50 IF A = 1
+60 PRINT "This is not executed"
+70 ELIF A = 2
+80 PRINT "A=2"
+90 END
+```
+The above code should print A=0 and A=2. Note that the variable A is 0 by default.
