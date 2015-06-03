@@ -7,10 +7,10 @@
 - NEW
 - RUN
 - (FOR)[Loops]
--(TO)[Loops]
--(STEP)[Loops]
--(NEXT)[Loops]
--(IF)[Conditionals]
+- (TO)[Loops]
+- (STEP)[Loops]
+- (NEXT)[Loops]
+- (IF)[Conditionals]
 -(ELIF)[Conditionals]
 -(ELSE)[Conditionals]
 -(END)[Conditionals]
