@@ -45,7 +45,7 @@ This code is rather self explaining. Besides mathematical operations, the follow
 41 DIM A = 2
 50 IF A = 1
 60 PRINT "This is not executed"
-70 ELIF A = 2
+70 ELIF A > 1
 80 PRINT "A=2"
 90 END
 ```
