@@ -2,11 +2,11 @@
 
 ## General
 
--LIST
--MEM
--NEW
--RUN
--(FOR)[Loops]
+- LIST
+- MEM
+- NEW
+- RUN
+- (FOR)[Loops]
 -(TO)[Loops]
 -(STEP)[Loops]
 -(NEXT)[Loops]
