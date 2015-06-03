@@ -10,7 +10,7 @@ The GOSUB command can be used to jump to another line in the program and runs un
 
 ## Example
 ```
-10 \\ Useless Program, not tested...
+10 // Useless Program, not tested...
 11 DIM A = 0
 20 GOSUB 100
 30 GOSUB 100
