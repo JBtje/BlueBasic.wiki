@@ -33,8 +33,9 @@ B = 2 * A
 
 Blue Basic also supports arrays. An array overrides the use of an integer variable and, instead, lets the variable be used to store an index set of values. For arrays, each element can hold an unsigned 8-bit value. In the following:
 
+```
 DIM A(10)
-
+```
 An array named "A" is defined to hold 10 byte elements. These have indexes between 0 and 9. Each element is accessed using its index, written in parenthesis after the array name.
 
 ```
