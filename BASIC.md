@@ -6,7 +6,7 @@
 - MEM
 - NEW
 - RUN
-- (FOR)[Loops]
+- [FOR](Loops)
 - (TO)[Loops]
 - (STEP)[Loops]
 - (NEXT)[Loops]
