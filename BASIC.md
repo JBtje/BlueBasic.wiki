@@ -72,7 +72,6 @@
 - BATTERY
 
 ## Bluetooth
-
 - GATT
 - SERVICE
 - CHARACTERISTIC
