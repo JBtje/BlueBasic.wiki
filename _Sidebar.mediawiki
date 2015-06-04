@@ -1,4 +1,4 @@
-#### General
+### General
 [FOR (Loops)](_FOR)  
 [TO (Loops)](_FOR)  
 [STEP (Loops)](_FOR)  
@@ -42,7 +42,7 @@
 [LEN](_LEN)  
 [RND](_RND)  
   
-#### Timers, interrupts and I/O
+### Timers, interrupts and I/O
 [TIMER](_TIMER)  
 [STOP](_STOP)  
 [REPEAT](_REPEAT)  
@@ -75,7 +75,7 @@
 [BATTERY](_BATTERY)  
 
 
-#### Bluetooth
+### Bluetooth
 [GATT](_GATT)  
 [SERVICE](_SERVICE)  
 [CHARACTERISTIC](_CHARACTERISTIC)  
@@ -98,7 +98,7 @@
 [BTPOKE](_BTPOKE)  
 [BTPEEK](_BTPEEK)  
 
-#### File system
+### File system
 OPEN  
 TRUNCATE  
 APPEND  
