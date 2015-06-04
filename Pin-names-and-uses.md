@@ -22,4 +22,4 @@ The following table describes how the pin names in BASIC are mapped to those of 
 | P2(1) |      |      |      |      |        | P2_1   |      |       |
 | P2(2) |      |      |      |      |        | P2_2   |      |       |
 | P2(3) |      |      |      |      |        | P2_3   |      |       |
-| P1(4) |      |      |      |      |        | P2_4   |      |       |
+| P2(4) |      |      |      |      |        | P2_4   |      |       |
