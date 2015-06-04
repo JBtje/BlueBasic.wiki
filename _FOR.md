@@ -5,7 +5,7 @@
 `NEXT <variable>`
 
 ## Description
-This code is rather self explaining. A [variable](_DIM) will contain the value <from>, up to <to>. It is possible to set a step size using STEP. If you want a loop with descending values, a negative step value for <step> should be provided e.g. "STEP -1".
+This code is rather self explaining. A [variable](_DIM) will contain the value <from>, up to <to>. It is possible to set a step size using STEP. If you want a loop with descending values, the <step> value must be negative e.g. "STEP -1".
 
 ## Example
 ```
