@@ -5,7 +5,7 @@
 `NEXT <variable>`
 
 ## Description
-This code is rather self explaining. A (variable)[Variables] will contain the value noted prior to the TO statement, up to the value after the TO statement. It is possible to set a step size using STEP. If you want a loop with descending values, a "STEP -1" must be provided.
+This code is rather self explaining. A [variable](_DIM) will contain the value noted prior to the TO statement, up to the value after the TO statement. It is possible to set a step size using STEP. If you want a loop with descending values, a "STEP -1" must be provided.
 
 ## Example
 ```
