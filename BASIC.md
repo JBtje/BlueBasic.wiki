@@ -2,17 +2,13 @@
 
 ## General
 
+
 - LIST
 - MEM
 - NEW
 - RUN
-- [FOR](Loops)
-- [TO](Loops)
-- [STEP](Loops)
-- [NEXT](Loops)
-- [IF](Conditionals)
-- [ELIF](Conditionals)
-- [ELSE](Conditionals)
+- [FOR / TO / STEP / NEXT](Loops)
+- [IF / ELIF / ELSE / END](Conditionals)
 - END
 - GOTO
 - [GOSUB](Subroutines)
