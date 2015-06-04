@@ -1,8 +1,8 @@
-### General
+## General
 [FOR (Loops)](_FOR)  
 [TO (Loops)](_FOR)  
-[STEP (Loops)](_FOR)  
 [NEXT (Loops)](_FOR)  
+[STEP (Loops)](_FOR)  
 [IF (Conditional)](_IF)  
 [ELIF (Conditional)](_IF)  
 [ELSE (Conditional)](_IF)  
