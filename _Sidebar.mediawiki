@@ -16,7 +16,6 @@
 [END](_END)  
 [GOTO](_GOTO)  
 [REM](_REM)  
-[//](_comment)  
 [PRINT](_PRINT)  
 [REBOOT](_REBOOT)  
 [AUTORUN](_AUTORUN)  
