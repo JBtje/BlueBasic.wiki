@@ -9,14 +9,14 @@ A list of all commands can be found [here](BASIC).
  * [Consoles](Consoles)
 * Basic BASIC
  * Hello World
- * [Variables](Variables)
- * [Loops](Loops)
- * [Conditionals](Conditionals)
- * [Subroutines](Subroutines)
+ * [Variables](_DIM)
+ * [Loops](_FOR)
+ * [Conditionals](_IF)
+ * [Subroutines](_GOSUB)
 * [I/O Pins](IO-Pins)
  * [Pin names and uses](Pin-names-and-uses)
- * [Using the WIRE command](Using-the-WIRE-command)
-* Time, delays and [timers](Timers)
+ * [Using the WIRE command](_WIRE)
+* Time, delays and [timers](_TIMER)
 * Interrupts
 * Power
  * [Monitoring power](Monitoring-Power)
