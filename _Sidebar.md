@@ -76,10 +76,10 @@
 [BTPEEK](_BTPOKE)*  
 
 ### File system
-OPEN  
-TRUNCATE  
-APPEND  
-READ  
-WRITE  
-CLOSE  
-EOF  
+[OPEN](File-System)*  
+[TRUNCATE](File-System)*  
+[APPEND](File-System)*  
+[READ](File-System)*  
+[WRITE](File-System)*  
+[CLOSE](File-System)*  
+[EOF](File-System)*  
