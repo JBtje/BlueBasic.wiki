@@ -33,7 +33,7 @@ This code is rather self explaining. Besides mathematical operations, the follow
 <  smaller than
 <= smaller than or equal
 == is equal
-!= Is not equal
+!= is not equal
 ```
 
 ## Example
