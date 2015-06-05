@@ -19,7 +19,7 @@ A list of all commands can be found [here](BASIC).
 * Time, delays and [timers](_TIMER)
 * Interrupts
 * Power
- * [Monitoring power](Monitoring-Power)
+ * [Monitoring power](_BATTERY)
  * Managing power
 * [Using SPI](Using-SPI)
 * [Using I2C](Using-I2C)
