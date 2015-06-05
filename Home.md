@@ -1,12 +1,11 @@
 # Blue Basic
 
 Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 and CC2541 Bluetooth chips.
-A list of all commands can be found [here](BASIC).
-* [Overview](./Blue-Basic:-An-Introduction)
+* [Overview](./1.Blue-Basic:-An-Introduction)
 * Hardware
  * Blue Basic Petra
- * [Getting started with your own hardware](./Getting-started:-Hello-World)
- * [Consoles](Consoles)
+ * [Getting started with your own hardware](./2.Getting-started:-Hello-World)
+ * [Consoles](3.Consoles)
 * Basic BASIC
  * Hello World
  * [Variables](_DIM)
@@ -23,7 +22,7 @@ A list of all commands can be found [here](BASIC).
  * Managing power
 * [Using SPI](_SPI)
 * [Using I2C](_I2C)
-* [Using Serial/UART](Serial)
+* [Using Serial/UART](_SERIAL)
 * Bluetooth Low Energy
  * Peripheral and Central
  * [Services, Characteristics and Values](Bluetooth-Services,-Characteristics-and-Value)
