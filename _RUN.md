@@ -3,7 +3,7 @@
 `RUN`
 
 ## Description
-When the `RUN` command is used, the program will execute from the first line. Content printed with `(PRINT)[_PRINT]` is returned to the command line.
+When the `RUN` command is used, the program will execute from the first line. Content printed with `[PRINT](_PRINT)` is returned to the command line.
 
 ## Example
 
