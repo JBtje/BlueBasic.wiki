@@ -58,9 +58,7 @@
 
 
 ### Bluetooth
-[GATT](_GATT)  
-[SERVICE](_SERVICE)  
-[CHARACTERISTIC](_CHARACTERISTIC)  
+[GATT](_GATT)*  
 [WRITENORSP](_WRITENORSP)  
 [NOTIFY](_NOTIFY)  
 [INDICATE](_INDICATE)  
@@ -84,4 +82,4 @@
 [CLOSE](File-System)*  
 [EOF](File-System)*  
    
-[Template](_TEMPLATE)
+[Template](_TEMPLATE)*
