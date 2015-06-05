@@ -1,14 +1,8 @@
 ### General
-[FOR (Loops)](_FOR)  
-[TO (Loops)](_FOR)  
-[STEP (Loops)](_FOR)  
-[NEXT (Loops)](_FOR)  
-[IF (Conditional)](_IF)  
-[ELIF (Conditional)](_IF)  
-[ELSE (Conditional)](_IF)  
-[END (Conditional)](_IF)  
-[GOSUB (Subroutine)](_GOSUB)  
-[DIM (Variable)](_DIM)  
+[FOR](_FOR)*  
+[IF](_IF)*  
+[GOSUB](_GOSUB)*  
+[DIM](_DIM)*  
 [LIST](_LIST)  
 [MEM](_MEM)  
 [NEW](_NEW)  
@@ -48,27 +42,17 @@
 [REPEAT](_REPEAT)  
 [MILLIS](_MILLIS)  
 [DELAY](_DELAY)  
-[PINMODE](_PINMODE)  
-[PULLUP (Pinmode)](_PINMODE)  
-[PULLDOWN (Pinmode)](_PINMODE)  
-[INPUT (Pinmode)](_PINMODE)  
-[ADC (Pinmode)](_PINMODE)  
-[OUTPUT (Pinmode)](_PINMODE)  
+[PINMODE](_PINMODE)*  
 [RISING](_RISING)  
 [FALLING](_FALLING)  
 [INTERRUPT](_INTERUPT)  
 [ATTACH](_ATTACH)  
 [DETACH](_DETACH)  
-[SERIAL](_SERIAL)  
-[SPI](_SPI)  
-[TRANSFER](_TRANSFER)  
-[MSB](_MSB)  
-[LSB](_LSB)  
-[MASTER](_MASTER)  
-[SLAVE](_SLAVE)  
+[SERIAL](_SERIAL) *  
+[SPI](_SPI) *  
 [ANALOG](_ANALOG)  
 [I2C](_I2C)  
-[WIRE](_WIRE)  
+[WIRE](_WIRE)*  
 [TIMEOUT](_TIMEOUT)  
 [WAIT](_WAIT)  
 [PULSE](_PULSE)  
