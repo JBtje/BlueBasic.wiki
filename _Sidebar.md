@@ -37,9 +37,7 @@
 [//](_comment)  
 
 ### Timers, interrupts and I/O
-[TIMER](_TIMER)  
-[STOP](_STOP)  
-[REPEAT](_REPEAT)  
+[TIMER](_TIMER)*  
 [MILLIS](_MILLIS)  
 [DELAY](_DELAY)  
 [PINMODE](_PINMODE)*  
@@ -51,7 +49,7 @@
 [SERIAL](_SERIAL) *  
 [SPI](_SPI) *  
 [ANALOG](_ANALOG)  
-[I2C](_I2C)  
+[I2C](_I2C)*  
 [WIRE](_WIRE)*  
 [TIMEOUT](_TIMEOUT)  
 [WAIT](_WAIT)  
