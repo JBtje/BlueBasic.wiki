@@ -28,7 +28,7 @@ A list of all commands can be found [here](BASIC).
  * Peripheral and Central
  * [Services, Characteristics and Values](Bluetooth-Services,-Characteristics-and-Value)
  * [Connections](Bluetooth-Connections)
- * [Adverts and Scans](Adverts-and-Scans)
+ * [Adverts and Scans](_SCAN)
  * Observing
  * Security
  * [Other options](BTPOKE-and-BTPEEK)
