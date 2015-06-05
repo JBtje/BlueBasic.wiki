@@ -10,3 +10,4 @@
 60 SPI TRANSFER P0(1) D
 70 PRINT D(0)," ",D(1)," ",D(2)," ",D(3)," ",D(4)
 ```
+More info [here](_SPI)
