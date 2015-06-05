@@ -15,4 +15,4 @@
 200 P0(0) = A
 210 RETURN
 ```
-More info [here](_ADVERT) and [here](_GATT)
+More info [here (ADVERT)](_ADVERT) and [here (GATT)](_GATT) and [here (PINMODE)](_PINMODE)
