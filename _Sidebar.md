@@ -5,8 +5,8 @@
 [DIM](_DIM)*  
 [LIST](_LIST)  
 [MEM](_MEM)  
-[NEW](_NEW)  
-[RUN](_RUN)  
+[NEW](_NEW)*  
+[RUN](_RUN)*  
 [END](_END)  
 [GOTO](_GOTO)  
 [REM](_REM)  
