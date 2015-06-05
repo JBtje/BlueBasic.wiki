@@ -38,6 +38,7 @@ This code is rather self explaining. Besides mathematical operations, the follow
 
 ## Example
 ```
+NEW
 10 // Untested code
 20 IF A = 0
 30 PRINT "A = 0"
@@ -48,5 +49,6 @@ This code is rather self explaining. Besides mathematical operations, the follow
 70 ELIF A > 1
 80 PRINT "A=2"
 90 END
+RUN
 ```
 The above code should print A=0 and A=2. Note that the variable A is 0 by default.
