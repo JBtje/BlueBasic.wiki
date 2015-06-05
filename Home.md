@@ -21,8 +21,8 @@ A list of all commands can be found [here](BASIC).
 * Power
  * [Monitoring power](_BATTERY)
  * Managing power
-* [Using SPI](Using-SPI)
-* [Using I2C](Using-I2C)
+* [Using SPI](_SPI)
+* [Using I2C](_I2C)
 * [Using Serial/UART](Serial)
 * Bluetooth Low Energy
  * Peripheral and Central
