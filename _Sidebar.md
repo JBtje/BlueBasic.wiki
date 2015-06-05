@@ -72,8 +72,8 @@
 [SCAN](_SCAN)*  
 [ACTIVE](_ACTIVE)  
 [DUPLICATES](_DUPLICATES)  
-[BTPOKE](_BTPOKE)  
-[BTPEEK](_BTPEEK)  
+[BTPOKE](_BTPOKE)*  
+[BTPEEK](_BTPOKE)*  
 
 ### File system
 OPEN  
