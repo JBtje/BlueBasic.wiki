@@ -1,4 +1,5 @@
 ```
+NEW
 10 // "A Simple iBeacon service"
 20 DIM M(5)
 30 // "Major (0-65535)"
@@ -17,3 +18,4 @@
 140 SCAN END
 AUTORUN ON
 ```
+More info [here](_SCAN)
