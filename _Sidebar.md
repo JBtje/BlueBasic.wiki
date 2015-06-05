@@ -48,7 +48,7 @@
 [DETACH](_DETACH)  
 [SERIAL](_SERIAL) *  
 [SPI](_SPI) *  
-[ANALOG](_ANALOG)  
+[ANALOG](IO-Pins)*  
 [I2C](_I2C)*  
 [WIRE](_WIRE)*  
 [TIMEOUT](_TIMEOUT)  
