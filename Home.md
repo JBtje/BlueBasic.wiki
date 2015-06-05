@@ -30,7 +30,7 @@ Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 a
  * [Adverts and Scans](_SCAN)
  * Observing
  * Security
- * [Other options](BTPOKE-and-BTPEEK)
+ * [Other options](_BTPOKE)
 * [File System](File-System)
 * Examples
  * Simple Bluetooth controlled LED
