@@ -56,7 +56,7 @@
 [TIMEOUT](_TIMEOUT)  
 [WAIT](_WAIT)  
 [PULSE](_PULSE)  
-[BATTERY](_BATTERY)  
+[BATTERY](_BATTERY)*  
 
 
 ### Bluetooth
