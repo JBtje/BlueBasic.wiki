@@ -33,3 +33,4 @@
 1220 NEXT Z
 1230 RETURN
 ```
+More info [here](_WIRE)
