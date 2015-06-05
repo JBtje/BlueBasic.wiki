@@ -8,13 +8,13 @@
 
 `GATT END`
   
-.  
-`GATT SERVICE "<uuid>" ONCONNECT GOSUB <linenr>`
-
-`GATT CLOSE`
 
 ## Description
 ...
 
 ## Example
+```
+GATT SERVICE "<uuid>" ONCONNECT GOSUB <linenr>
 ...
+GATT CLOSE
+```
