@@ -39,11 +39,10 @@ This code is rather self explaining. Besides mathematical operations, the follow
 ## Example
 ```
 NEW
-10 // Untested code
-20 IF A = 0
-30 PRINT "A = 0"
-50 END
-41 DIM A = 2
+10 IF A = 0
+20 PRINT "A = 0"
+30 END
+40 DIM A = 2
 50 IF A = 1
 60 PRINT "This is not executed"
 70 ELIF A > 1
@@ -51,4 +50,4 @@ NEW
 90 END
 RUN
 ```
-The above code should print A=0 and A=2. Note that the variable A is 0 by default.
+The above code prints A=0 and A=2. Note that the variable A is 0 by default.
