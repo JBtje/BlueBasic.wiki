@@ -12,7 +12,7 @@ NEW
 20 PRINT A
 LIST
 ```
-Returns
+Returns:
 ```
 10 A = 1
 20 PRINT A
