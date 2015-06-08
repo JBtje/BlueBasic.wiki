@@ -58,3 +58,15 @@ A(2) = 3
 ```
 
 Unlike integer variables, arrays are not global. Arrays only exist after the "DIM" definition is executed. If this happens in a [Subroutine](Subroutines) (see GOSUB), the array will only exist for the duration of the subroutine.
+
+## Example
+
+```
+NEW
+10 DIM a(2)
+20 a(0) = 1
+30 a(1) = 2
+40 print a(1)
+RUN
+```
+The above example prints the value "2".
