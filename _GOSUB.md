@@ -11,8 +11,8 @@ If an array is defined (using [DIM](Variables)) in a Subroutine, the array will 
 
 ## Example
 ```
-10 // Useless Program, not tested...
-11 DIM A = 0
+NEW
+10 A = 0
 20 GOSUB 100
 30 GOSUB 100
 40 GOSUB 100
@@ -22,5 +22,6 @@ If an array is defined (using [DIM](Variables)) in a Subroutine, the array will 
 60 END
 100 A = A + 1
 110 RETURN
+RUN
 ```
 Above example should print "5"
