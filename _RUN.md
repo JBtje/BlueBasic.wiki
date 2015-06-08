@@ -12,4 +12,4 @@ NEW
 10 print "Hello World"
 RUN
 ```
-The above example will print the "Hello World" string to the command line.
+The above example prints the "Hello World" string to the command line.
