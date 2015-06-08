@@ -32,6 +32,8 @@ See pinout reference for more information.
 | 2    | 1    | 0    |
 | 3    | 1    | 1    |
 
+More information about CPOL and CPHA can be found [here](http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus#Clock_polarity_and_phase)
+
 ### SPI endian
 
 | Endian |                          |
