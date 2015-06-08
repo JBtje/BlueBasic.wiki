@@ -3,7 +3,7 @@
 [IF](_IF)*  
 [GOSUB](_GOSUB)*  
 [DIM](_DIM)*  
-[LIST](_LIST)  
+[LIST](_LIST)*  
 [MEM](_MEM)  
 [NEW](_NEW)*  
 [RUN](_RUN)*  
