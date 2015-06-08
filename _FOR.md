@@ -9,12 +9,13 @@ This code is rather self explaining. A [variable](_DIM) will contain the value <
 
 ## Example
 ```
-01 // Untested code
+NEW
 10 FOR A = 1 TO 10
 20 PRINT A
 30 NEXT A
 40 FOR A = 10 TO 1 STEP -1
 50 PRINT A
 60 NEXT A
+RUN
 ```
-The above example should output the numbers 1 to 10 and 10 to 1.
+The above example outputs the numbers 1 to 10 and 10 to 1.
