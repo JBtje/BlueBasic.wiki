@@ -36,6 +36,7 @@ Blue Basic is a BASIC interpreter design to run on the Texas Instrument CC2540 a
  * [Simple Bluetooth controlled LED](wiki/Example:-Simple Bluetooth controlled LED)
  * [iBeacon](https:wiki/Example:-iBeacon)
  * [SPI: Communication with MB85RS64V FRAM chip](https:wiki/Example:-SPI)
+ * [SPI: Communication with BMA 180 accelerometer](https:wiki/Example:-SPI---BMA180)
  * Bluetooth advert scanning
  * [WIRE: Reading the DHT-22 humidity and temperature sensor](https:wiki/Example:-Reading-the-DHT-22-humidity-and-temperature-sensor)
  * [I2C: Communication with DS3231 RTC](https:wiki/Example:-Reading-the-DS3231-realtime-clock)
