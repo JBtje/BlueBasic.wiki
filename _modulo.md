@@ -3,7 +3,7 @@
 `%`
 
 ## Description
-The `%` (modulus) returns the remaining of the division.
+The `%` (modulo) returns the remainder of the division.
 
 ## Example
 ```
