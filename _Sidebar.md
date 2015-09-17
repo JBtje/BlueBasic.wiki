@@ -22,16 +22,16 @@
 [\*](_multiply)  
 [/](_divide)  
 [%](_modulo)  
-[&](_and)  
-[|](_or)  
-[^](_xor)  
-[\>](_greater)  
-[\>\=](_greater_equal)  
-[\<](_smaller)  
-[\<\=](_smaller_equal)  
-[\=](_DIM) * 
-[\==](_equal)  
-[\!=](_notequal)  
+[&](_IF) *  
+[|](_IF) *  
+[^](_IF) *  
+[\>](_IF) *  
+[\>\=](_IF) *  
+[\<](_IF) *  
+[\<\=](_IF) *  
+[\=](_DIM) *  
+[\==](_IF) *  
+[\!=](_IF) *  
 [\<\<](_bitshiftleft) *  
 [\>\>](_bitshiftright) *  
 [//](_comment) *  
