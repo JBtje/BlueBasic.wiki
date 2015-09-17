@@ -1,12 +1,12 @@
 ### General
-[FOR](_FOR)*  
-[IF](_IF)*  
-[GOSUB](_GOSUB)*  
-[DIM](_DIM)*  
-[LIST](_LIST)*  
+[FOR](_FOR) *  
+[IF](_IF) *  
+[GOSUB](_GOSUB) *  
+[DIM](_DIM) *  
+[LIST](_LIST) *  
 [MEM](_MEM)  
-[NEW](_NEW)*  
-[RUN](_RUN)*  
+[NEW](_NEW) *  
+[RUN](_RUN) *  
 [END](_END)  
 [GOTO](_GOTO)  
 [REM](_REM)  
@@ -17,7 +17,7 @@
 [ABS](_ABS)  
 [LEN](_LEN)  
 [RND](_RND)  
-[\+](_plus)*  
+[\+](_plus) *  
 [\-](_minus)  
 [\*](_multiply)  
 [/](_divide)  
@@ -32,8 +32,8 @@
 [\=](_DIM)  
 [\==](_equal)  
 [\!=](_notequal)  
-[\<\<](_bitshiftleft)  
-[\>\>](_bitshiftright)  
+[\<\<](_bitshiftleft) *  
+[\>\>](_bitshiftright) *  
 [//](_comment)  
 
 ### Timers, interrupts and I/O
