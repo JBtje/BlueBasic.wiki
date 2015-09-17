@@ -2,8 +2,7 @@
 BMA 180 is a triaxial, ultra high performance digital accelerometer with switchable g-ranges and bandwidths and integrated thermometer. We can read this sensor via I2C or SPI. In this example the SPI interface is being used. The "BLE RF-BM-S02" bluetooth module is used.
 
 ## Connecting
-    (pin) name = type
-
+(pin) name = type
     BLE RF-BM-S02
     (17) P02 = MISO
     (16) P03 = MOSI
