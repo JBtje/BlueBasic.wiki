@@ -14,9 +14,9 @@
 [REBOOT](_REBOOT) -  
 [AUTORUN](_AUTORUN) -  
 [CONFIG](_CONFIG) -  
-[ABS](_ABS) -  
+[ABS](_ABS)  
 [LEN](_LEN) -  
-[RND](_RND) -  
+[RND](_RND)  
 [\+](_plus)  
 [\-](_minus)  
 [\*](_multiply)  
