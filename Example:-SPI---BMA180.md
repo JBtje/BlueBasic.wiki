@@ -3,6 +3,7 @@ BMA 180 is a triaxial, ultra high performance digital accelerometer with switcha
 
 ## Connecting
 (pin) name = type
+
     BLE RF-BM-S02
     (17) P02 = MISO
     (16) P03 = MOSI
