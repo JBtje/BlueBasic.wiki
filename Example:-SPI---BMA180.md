@@ -37,3 +37,6 @@ BMA 180 is a triaxial, ultra high performance digital accelerometer with switcha
 
 The above script uses the SPI0 protocol, whereas MISO is located at P02 (see: [Pin names and uses](https://github.com/JBtje/BlueBasic/wiki/Pin-names-and-uses)). The script uses a 1 Mhz bus speed (see: [SPI](https://github.com/JBtje/BlueBasic/wiki/_SPI)).
 After setting up the bluetooth chip with the correct parameters, it defiles (line 50) a variable U as an array of 10 bytes (see: [DIM](https://github.com/JBtje/BlueBasic/wiki/_DIM))
+
+According to the BMA 180 memory, the X-axis accelerometer LSB is located at U(3) and MSB at U(4). The rightshift for the LSB byte, is needed because the most right two bits are not used. The MSB byte contains bit 14-7, meaning a shift of 6 to the left is needed.
+The default 
