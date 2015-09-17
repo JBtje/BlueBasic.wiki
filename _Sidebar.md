@@ -17,7 +17,7 @@
 [ABS](_ABS)  
 [LEN](_LEN)  
 [RND](_RND)  
-[\+](_plus)  
+[\+](_plus)*  
 [\-](_minus)  
 [\*](_multiply)  
 [/](_divide)  
