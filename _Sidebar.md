@@ -37,49 +37,49 @@
 [//](_comment)  
 
 ### Timers, interrupts and I/O
-[TIMER](_TIMER)*  
-[MILLIS](_MILLIS)  
-[DELAY](_DELAY)  
-[PINMODE](_PINMODE)*  
-[RISING](_RISING)  
-[FALLING](_FALLING)  
-[INTERRUPT](_INTERUPT)  
-[ATTACH](_ATTACH)  
-[DETACH](_DETACH)  
-[SERIAL](_SERIAL) *  
-[SPI](_SPI) *  
-[ANALOG](IO-Pins)*  
-[I2C](_I2C)*  
-[WIRE](_WIRE)*  
-[TIMEOUT](_TIMEOUT)  
-[WAIT](_WAIT)  
-[PULSE](_PULSE)  
-[BATTERY](_BATTERY)*  
+[TIMER](_TIMER)  
+[MILLIS](_MILLIS) -  
+[DELAY](_DELAY) -  
+[PINMODE](_PINMODE)  
+[RISING](_RISING) -  
+[FALLING](_FALLING) -  
+[INTERRUPT](_INTERUPT) -  
+[ATTACH](_ATTACH) -  
+[DETACH](_DETACH) -  
+[SERIAL](_SERIAL)  
+[SPI](_SPI)  
+[ANALOG](IO-Pins)  
+[I2C](_I2C)  
+[WIRE](_WIRE)  
+[TIMEOUT](_TIMEOUT) -  
+[WAIT](_WAIT) -  
+[PULSE](_PULSE) -  
+[BATTERY](_BATTERY)  
 
 
 ### Bluetooth
-[GATT](_GATT)*  
-[WRITENORSP](_WRITENORSP)  
-[NOTIFY](_NOTIFY)  
-[INDICATE](_INDICATE)  
-[GATT ONREAD](_GATT-ONREAD)  
-[GATT ONWRITE](_GATT-ONWRITE)  
-[GATT ONCONNECT](_GATT-ONCONNECT)*  
-[GATT ONDISCOVER](_GATT-ONDISCOVER)  
-[ADVERT](_SCAN)*  
-[SCAN](_SCAN)*  
-[ACTIVE](_ACTIVE)  
-[DUPLICATES](_DUPLICATES)  
-[BTPOKE](_BTPOKE)*  
-[BTPEEK](_BTPOKE)*  
+[GATT](_GATT)  
+[WRITENORSP](_WRITENORSP) -  
+[NOTIFY](_NOTIFY) -  
+[INDICATE](_INDICATE) -  
+[GATT ONREAD](_GATT-ONREAD) -  
+[GATT ONWRITE](_GATT-ONWRITE) -  
+[GATT ONCONNECT](_GATT-ONCONNECT)  
+[GATT ONDISCOVER](_GATT-ONDISCOVER) -  
+[ADVERT](_SCAN)  
+[SCAN](_SCAN)  
+[ACTIVE](_ACTIVE) -  
+[DUPLICATES](_DUPLICATES) -  
+[BTPOKE](_BTPOKE)  
+[BTPEEK](_BTPOKE)  
 
 ### File system
-[OPEN](File-System)*  
-[TRUNCATE](File-System)*  
-[APPEND](File-System)*  
-[READ](File-System)*  
-[WRITE](File-System)*  
-[CLOSE](File-System)*  
-[EOF](File-System)*  
+[OPEN](File-System)  
+[TRUNCATE](File-System)  
+[APPEND](File-System)  
+[READ](File-System)  
+[WRITE](File-System)  
+[CLOSE](File-System)  
+[EOF](File-System)  
    
 [Template](_TEMPLATE)*
