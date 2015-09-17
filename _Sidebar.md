@@ -12,7 +12,7 @@
 [REM](_REM) -  
 [PRINT](_PRINT)  
 [REBOOT](_REBOOT)  
-[AUTORUN](_AUTORUN) -  
+[AUTORUN](_AUTORUN)  
 [CONFIG](_CONFIG) -  
 [ABS](_ABS)  
 [LEN](_LEN) -  
