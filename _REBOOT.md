@@ -20,5 +20,6 @@ Returns:
 1
 1
 ...
+REBOOT<enter> to stop the program from running
 ```
 Note: Reboot can be typed in the console, as well as sent using enter, even though the number "1" is comming in all the time.
