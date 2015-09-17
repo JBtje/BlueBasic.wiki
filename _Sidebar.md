@@ -3,14 +3,14 @@
 [IF](_IF) *  
 [GOSUB](_GOSUB) *  
 [DIM](_DIM) *  
-[LIST](_LIST) *  
+[LIST](_LIST)  
 [MEM](_MEM)  
 [NEW](_NEW) *  
 [RUN](_RUN) *  
-[END](_END)  
+[END](_END) *  
 [GOTO](_GOTO)  
 [REM](_REM)  
-[PRINT](_PRINT)  
+[PRINT](_PRINT) * 
 [REBOOT](_REBOOT)  
 [AUTORUN](_AUTORUN)  
 [CONFIG](_CONFIG)  
@@ -29,12 +29,12 @@
 [\>\=](_greater_equal)  
 [\<](_smaller)  
 [\<\=](_smaller_equal)  
-[\=](_DIM)  
+[\=](_DIM) * 
 [\==](_equal)  
 [\!=](_notequal)  
 [\<\<](_bitshiftleft) *  
 [\>\>](_bitshiftright) *  
-[//](_comment)  
+[//](_comment) *  
 
 ### Timers, interrupts and I/O
 [TIMER](_TIMER)*  
