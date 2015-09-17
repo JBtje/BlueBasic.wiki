@@ -11,7 +11,7 @@
 [GOTO](_GOTO)  
 [REM](_REM) -  
 [PRINT](_PRINT)  
-[REBOOT](_REBOOT) -  
+[REBOOT](_REBOOT)  
 [AUTORUN](_AUTORUN) -  
 [CONFIG](_CONFIG) -  
 [ABS](_ABS)  
