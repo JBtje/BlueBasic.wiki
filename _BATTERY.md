@@ -15,3 +15,6 @@ OK
 ```
 
 The battery level here is 2.5V. The application can use this to estimate how much power remains.
+
+## Note
+This function does not work properly after switching SPI.
