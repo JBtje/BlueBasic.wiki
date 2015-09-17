@@ -39,7 +39,7 @@
 ### Timers, interrupts and I/O
 [TIMER](_TIMER)  
 [MILLIS](_MILLIS) -  
-[DELAY](_DELAY) -  
+[DELAY](_DELAY)  
 [PINMODE](_PINMODE)  
 [RISING](_RISING) -  
 [FALLING](_FALLING) -  
