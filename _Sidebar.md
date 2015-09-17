@@ -8,9 +8,9 @@
 [NEW](_NEW) *  
 [RUN](_RUN) *  
 [END](_END) *  
-[GOTO](_GOTO)  
+[GOTO](_GOTO) *  
 [REM](_REM)  
-[PRINT](_PRINT) * 
+[PRINT](_PRINT) *  
 [REBOOT](_REBOOT)  
 [AUTORUN](_AUTORUN)  
 [CONFIG](_CONFIG)  
