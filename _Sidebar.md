@@ -9,7 +9,7 @@
 [RUN](_RUN)  
 [END](_END)  
 [GOTO](_GOTO)  
-[REM](_REM) -  
+[REM](_REM)   
 [PRINT](_PRINT)  
 [REBOOT](_REBOOT)  
 [RETURN](_RETURN)  
