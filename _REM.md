@@ -3,7 +3,7 @@
 `REM`
 
 ## Description
-The `REM` command is used to indicate comment.
+The `REM` command allows you to place text inline. It is the same as (\\)[_\\].
 
 ## Example
 ```
