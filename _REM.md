@@ -3,7 +3,7 @@
 `REM`
 
 ## Description
-The `REM` command allows you to place text inline. It does the same as (//)[_//].
+The `REM` command allows you to place text inline. It does the same as [//](_//).
 
 ## Example
 ```
