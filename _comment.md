@@ -3,7 +3,7 @@
 `//`
 
 ## Description
-The `//` command allows you to place text inline.
+The `//` command allows you to place text inline. It does the same as [REM](_REM).
 
 ## Example
 ```
