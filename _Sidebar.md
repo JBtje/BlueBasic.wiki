@@ -16,7 +16,7 @@
 [AUTORUN](_AUTORUN)  
 [CONFIG](_CONFIG) -  
 [ABS](_ABS)  
-[LEN](_LEN) -  
+[LEN](_LEN) !  
 [RND](_RND)  
 [\+](_plus)  
 [\-](_minus)  
